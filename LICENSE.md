@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Arena Breakout: Infinite External](https://img.shields.io/badge/Download%20Arena%20Breakout%3A%20Infinite%20External-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download Arena Breakout: Infinite External](https://img.shields.io/badge/Download%20Arena%20Breakout%3A%20Infinite%20External-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **Arena Breakout: Infinite External** for Roblox — Aimbot, W
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://rckeymftgtad.github.io/macos-setup/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ovvuqipxwxtk.github.io/mac-core/)
 
 </div>
 
